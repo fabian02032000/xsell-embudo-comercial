@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T15:48:25.577371+00:00",
+  "generado": "2026-12-01T06:16:15.530036+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73029,7 +73029,7 @@
         }
       ]
     },
-    "2026-11-30": {
+    "2026-12-01": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81454,12 +81454,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 654,
+    "total_enviados": 655,
     "tasa_apertura": 54.0,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 21.6,
+    "tasa_respuestas": 21.8,
     "cobertura_rubro": 6.1,
     "detalle": [
+      {
+        "id": "122274334850",
+        "destinatario_email": "mvilla@crp.com.pe;czegarraq@crp.com.pe;jbalois@crp.com.pe",
+        "destinatario_nombre": null,
+        "empresa": "Crp",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRE: Propuesta económica Xsell - Clínica Ricardo Palma",
+        "fecha": "2026-11-30",
+        "hora": "19:29",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 19,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "122243100701",
         "destinatario_email": "mvilla@crp.com.pe;dgrajeda@crp.com.pe;czegarraq@crp.com.pe",
@@ -81472,9 +81488,9 @@
         "hora": "14:59",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 15,
+        "aperturas": 19,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 2
       },
       {
         "id": "122186334872",
@@ -81488,9 +81504,9 @@
         "hora": "04:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 15,
+        "aperturas": 19,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 2
       },
       {
         "id": "122145263111",
@@ -81504,9 +81520,9 @@
         "hora": "17:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 15,
+        "aperturas": 19,
         "clics": 0,
-        "respuestas": 1
+        "respuestas": 2
       },
       {
         "id": "122140687714",
@@ -127727,7 +127743,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1007,
+    "correos": 1009,
     "notas": 372,
     "llamadas": 397,
     "disponible": true
