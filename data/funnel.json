@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T06:16:15.530036+00:00",
+  "generado": "2026-12-02T03:08:21.441295+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73029,7 +73029,7 @@
         }
       ]
     },
-    "2026-12-01": {
+    "2026-12-02": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81472,7 +81472,7 @@
         "hora": "19:29",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 19,
+        "aperturas": 21,
         "clics": 0,
         "respuestas": 0
       },
@@ -81488,7 +81488,7 @@
         "hora": "14:59",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 19,
+        "aperturas": 21,
         "clics": 0,
         "respuestas": 2
       },
@@ -81504,7 +81504,7 @@
         "hora": "04:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 19,
+        "aperturas": 21,
         "clics": 0,
         "respuestas": 2
       },
@@ -81520,7 +81520,7 @@
         "hora": "17:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 19,
+        "aperturas": 21,
         "clics": 0,
         "respuestas": 2
       },
