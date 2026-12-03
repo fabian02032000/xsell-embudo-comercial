@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T03:08:21.441295+00:00",
+  "generado": "2026-12-03T02:18:45.152605+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -72793,38 +72793,8 @@
           "fuente": "MKT Pauta",
           "contacto": "LukiCat",
           "negocio": "LukiCat",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
-          "origen": "HubSpot",
-          "motivo": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "fuente": "MKT Pauta",
-          "contacto": "Edgardo Valer Pinto",
-          "negocio": "edvapi eirl",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
-          "origen": "HubSpot",
-          "motivo": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "fuente": "MKT Pauta",
-          "contacto": "Miguel Ángel Rodriguez eza",
-          "negocio": "Kuadrante",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
-          "origen": "HubSpot",
-          "motivo": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "fuente": "MKT Pauta",
-          "contacto": "Antonio Orihuela",
-          "negocio": "Almajer global sac",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
           "origen": "HubSpot",
           "motivo": null
         },
@@ -72843,6 +72813,16 @@
           "fuente": "MKT Pauta",
           "contacto": "alexander yllescas",
           "negocio": "Independiente",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "fuente": "MKT Pauta",
+          "contacto": "Edgardo Valer Pinto",
+          "negocio": "edvapi eirl",
           "etapa": "Descartada",
           "nivel": "Fuera del embudo",
           "origen": "HubSpot",
@@ -72873,6 +72853,26 @@
           "fuente": "MKT Pauta",
           "contacto": "Racacha Diego",
           "negocio": "Bodega lina",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "fuente": "MKT Pauta",
+          "contacto": "Miguel Ángel Rodriguez eza",
+          "negocio": "Kuadrante",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "fuente": "MKT Pauta",
+          "contacto": "Antonio Orihuela",
+          "negocio": "Almajer global sac",
           "etapa": "Descartada",
           "nivel": "Fuera del embudo",
           "origen": "HubSpot",
@@ -72913,28 +72913,8 @@
           "fuente": "MKT Pauta",
           "contacto": "Freddy Saravia",
           "negocio": "Neuma Perú ",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
-          "origen": "HubSpot",
-          "motivo": null
-        },
-        {
-          "fecha": "2026-11-18",
-          "fuente": "MKT Pauta",
-          "contacto": "Jessica Pineda Llerena",
-          "negocio": "PINEDA AUTOMOTRIZ SAC",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
-          "origen": "HubSpot",
-          "motivo": null
-        },
-        {
-          "fecha": "2026-11-18",
-          "fuente": "MKT Pauta",
-          "contacto": "Marco Paul Garcia Galdo",
-          "negocio": "Indianorg ",
-          "etapa": "Prospectos Contactados",
-          "nivel": "Contactos",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
           "origen": "HubSpot",
           "motivo": null
         },
@@ -72953,6 +72933,26 @@
           "fuente": "MKT Pauta",
           "contacto": "Anthony Diaz Vega",
           "negocio": "Marketing E.S Perú",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "fuente": "MKT Pauta",
+          "contacto": "Jessica Pineda Llerena",
+          "negocio": "PINEDA AUTOMOTRIZ SAC",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "fuente": "MKT Pauta",
+          "contacto": "Marco Paul Garcia Galdo",
+          "negocio": "Indianorg ",
           "etapa": "Descartada",
           "nivel": "Fuera del embudo",
           "origen": "HubSpot",
@@ -73030,6 +73030,35 @@
       ]
     },
     "2026-12-02": {
+      "fuentes": {
+        "Comercial": {
+          "contactos": 1,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "MKT Pauta": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "LinkedIn PACS": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        }
+      },
+      "total": {
+        "contactos": 1,
+        "reuniones": 0,
+        "propuestas": 0,
+        "ventas": 0
+      },
+      "detalle": []
+    },
+    "2026-12-03": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81367,6 +81396,12 @@
       "email": "distribucionzonanorte@yadea.pe"
     },
     {
+      "deal_id": "67997174164",
+      "negocio": "LukiCat",
+      "contacto": "LukiCat",
+      "email": "leemayckol@gmail.com"
+    },
+    {
       "deal_id": "67997174390",
       "negocio": "NAVAS inmobiliaria",
       "contacto": "Jonathan Vasquez",
@@ -81415,6 +81450,12 @@
       "email": "javiercarrilloperu@gmail.com"
     },
     {
+      "deal_id": "68034134096",
+      "negocio": "edvapi eirl",
+      "contacto": "Edgardo Valer Pinto",
+      "email": "edvapi62@gmail.com"
+    },
+    {
       "deal_id": "68034134149",
       "negocio": "Pineda Automotriz sac",
       "contacto": "Luis Alberto Pineda Llerena",
@@ -81433,10 +81474,28 @@
       "email": "diegoarmando_10_11@hotmail.com"
     },
     {
+      "deal_id": "68034136108",
+      "negocio": "Kuadrante",
+      "contacto": "Miguel Ángel Rodriguez eza",
+      "email": "miguel@kuadante.com"
+    },
+    {
       "deal_id": "68035790984",
       "negocio": "EL PERFIL",
       "contacto": "Rosmery Guizado",
       "email": ""
+    },
+    {
+      "deal_id": "68035845702",
+      "negocio": "Almajer global sac",
+      "contacto": "Antonio Orihuela",
+      "email": "aorihuela@almajer.com.pe"
+    },
+    {
+      "deal_id": "68147677856",
+      "negocio": "Neuma Perú ",
+      "contacto": "Freddy Saravia",
+      "email": "fsaravia@neumaperu.com.pe"
     },
     {
       "deal_id": "68147740306",
@@ -81449,17 +81508,189 @@
       "negocio": "Marketing E.S Perú",
       "contacto": "Anthony Diaz Vega",
       "email": "adiazv@fonbienes.com.pe"
+    },
+    {
+      "deal_id": "68148112015",
+      "negocio": "PINEDA AUTOMOTRIZ SAC",
+      "contacto": "Jessica Pineda Llerena",
+      "email": "jessica.pineda@pinedautomotriz.com"
+    },
+    {
+      "deal_id": "68156697717",
+      "negocio": "Indianorg ",
+      "contacto": "Marco Paul Garcia Galdo",
+      "email": "mgarcia@indianorg.com"
     }
   ],
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 655,
-    "tasa_apertura": 54.0,
+    "total_enviados": 665,
+    "tasa_apertura": 53.4,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 21.8,
-    "cobertura_rubro": 6.1,
+    "tasa_respuestas": 21.5,
+    "cobertura_rubro": 6.2,
     "detalle": [
+      {
+        "id": "122446051230",
+        "destinatario_email": "imansilla@autolandperu.com",
+        "destinatario_nombre": "Jim Alvarado",
+        "empresa": "Autolandperu",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "Electrificados con 83.1% más de ventas",
+        "fecha": "2026-12-02",
+        "hora": "13:57",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122446068060",
+        "destinatario_email": "paola.lora@gacsa.pe",
+        "destinatario_nombre": "Paola  Lora Chaman",
+        "empresa": "Gacsa",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "Híbridos, 44% de los electrificados",
+        "fecha": "2026-12-02",
+        "hora": "13:56",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122422555715",
+        "destinatario_email": "gissela.hidalgo@paz.pe",
+        "destinatario_nombre": "Gissela Hidalgo",
+        "empresa": "Paz Inmobiliaria",
+        "empresa_adivinada": false,
+        "rubro": "Real Estate",
+        "asunto": "El 49.4% de las ventas mide entre 40 y 60 m2",
+        "fecha": "2026-12-02",
+        "hora": "13:55",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122422554980",
+        "destinatario_email": "sfebres@menorca.com.pe",
+        "destinatario_nombre": "Sandra Febres Milla",
+        "empresa": "Menorca",
+        "empresa_adivinada": false,
+        "rubro": "Real Estate",
+        "asunto": "Lima Moderna vendió 9,575 viviendas",
+        "fecha": "2026-12-02",
+        "hora": "13:54",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122446048113",
+        "destinatario_email": "callcenter@imagina.pe",
+        "destinatario_nombre": null,
+        "empresa": "Imagina",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "Más interesados y más seguimiento",
+        "fecha": "2026-12-02",
+        "hora": "13:53",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122422553446",
+        "destinatario_email": "hola@cpinmobiliaria.com",
+        "destinatario_nombre": null,
+        "empresa": "Cpinmobiliaria",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "El 49.4% de las ventas mide entre 40 y 60 m2",
+        "fecha": "2026-12-02",
+        "hora": "13:52",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 1,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122422541149",
+        "destinatario_email": "ventas@armonhy.com.pe",
+        "destinatario_nombre": null,
+        "empresa": "Armonhy",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "El stock se agota en 20 meses",
+        "fecha": "2026-12-02",
+        "hora": "13:51",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122446030899",
+        "destinatario_email": "contacto@urbalima.pe",
+        "destinatario_nombre": null,
+        "empresa": "Urbalima",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "Lima Moderna vendió 9,575 viviendas",
+        "fecha": "2026-12-02",
+        "hora": "13:50",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122446017956",
+        "destinatario_email": "milote@vivemasinmobiliaria.com",
+        "destinatario_nombre": null,
+        "empresa": "Vivemasinmobiliaria",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "23,626 viviendas vendidas y 26% más",
+        "fecha": "2026-12-02",
+        "hora": "13:45",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122422511959",
+        "destinatario_email": "contacto@grupozlatsu.com",
+        "destinatario_nombre": null,
+        "empresa": "Grupozlatsu",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "El 49.4% de las ventas mide entre 40 y 60 m2",
+        "fecha": "2026-12-02",
+        "hora": "13:44",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "122274334850",
         "destinatario_email": "mvilla@crp.com.pe;czegarraq@crp.com.pe;jbalois@crp.com.pe",
@@ -81472,7 +81703,7 @@
         "hora": "19:29",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 21,
+        "aperturas": 22,
         "clics": 0,
         "respuestas": 0
       },
@@ -81488,7 +81719,7 @@
         "hora": "14:59",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 21,
+        "aperturas": 22,
         "clics": 0,
         "respuestas": 2
       },
@@ -81504,7 +81735,7 @@
         "hora": "04:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 21,
+        "aperturas": 22,
         "clics": 0,
         "respuestas": 2
       },
@@ -81520,7 +81751,7 @@
         "hora": "17:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 21,
+        "aperturas": 22,
         "clics": 0,
         "respuestas": 2
       },
@@ -93436,7 +93667,7 @@
       {
         "etapa": "1275439753",
         "etapa_label": "Prospectos Contactados",
-        "cantidad": 378,
+        "cantidad": 371,
         "valor": 15874583.0
       },
       {
@@ -93484,7 +93715,7 @@
       {
         "etapa": "closedlost",
         "etapa_label": "Descartada",
-        "cantidad": 1396,
+        "cantidad": 1403,
         "valor": 123067885.2
       },
       {
@@ -93496,6 +93727,244 @@
     ]
   },
   "negocios_detalle": [
+    {
+      "id": "56200585896",
+      "nombre": "Autoland Perú Perfilamiento de Leads ",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "LEADS",
+      "tipo_negocio_label": "Perfilamiento de Leads",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 60000.0,
+      "creado": "2026-02-13",
+      "cierre": "2026-02-28",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65173175656",
+      "nombre": "Armonhy Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-22",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65176223134",
+      "nombre": "Grupo Zlatsu Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-22",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65180493098",
+      "nombre": "Vivemás Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-22",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65182336672",
+      "nombre": "Inmobiliaria Urbalima",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-22",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65183130910",
+      "nombre": "CP Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-22",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65294998415",
+      "nombre": "Imagina Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-28",
+      "cierre": "2026-09-30",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65719584153",
+      "nombre": "Paz Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-05",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "65742111019",
+      "nombre": "Menorca Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-05",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "66541720741",
+      "nombre": "Post venta GACSA",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "VENTAS",
+      "tipo_negocio_label": "Ventas",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-21",
+      "cierre": null,
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "67997174164",
+      "nombre": "LukiCat",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-17",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68034134096",
+      "nombre": "edvapi eirl",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-17",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68034136108",
+      "nombre": "Kuadrante",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-17",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68035845702",
+      "nombre": "Almajer global sac",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-17",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68147677856",
+      "nombre": "Neuma Perú ",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-18",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68148112015",
+      "nombre": "PINEDA AUTOMOTRIZ SAC",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-18",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
+    {
+      "id": "68156697717",
+      "nombre": "Indianorg ",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-11-18",
+      "cierre": "2026-12-02",
+      "ultima_actividad": "2026-12-02"
+    },
     {
       "id": "68715571312",
       "nombre": "Clínica Ricardo Palma ",
@@ -94127,34 +94596,6 @@
       "ultima_actividad": "2026-11-24"
     },
     {
-      "id": "67997174164",
-      "nombre": "LukiCat",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-17",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "68034134096",
-      "nombre": "edvapi eirl",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-17",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
       "id": "68034134149",
       "nombre": "Pineda Automotriz sac",
       "pais": "Perú",
@@ -94183,20 +94624,6 @@
       "ultima_actividad": "2026-11-24"
     },
     {
-      "id": "68034136108",
-      "nombre": "Kuadrante",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-17",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
       "id": "68035790984",
       "nombre": "EL PERFIL",
       "pais": "Perú",
@@ -94209,76 +94636,6 @@
       "creado": "2026-11-16",
       "cierre": "2026-11-24",
       "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "68035845702",
-      "nombre": "Almajer global sac",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-17",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "68147677856",
-      "nombre": "Neuma Perú ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-18",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "68148112015",
-      "nombre": "PINEDA AUTOMOTRIZ SAC",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-18",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "68156697717",
-      "nombre": "Indianorg ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-18",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-11-24"
-    },
-    {
-      "id": "65183130910",
-      "nombre": "CP Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-22",
-      "cierre": null,
-      "ultima_actividad": "2026-11-21"
     },
     {
       "id": "59963223397",
@@ -94323,20 +94680,6 @@
       "ultima_actividad": "2026-11-18"
     },
     {
-      "id": "65294998415",
-      "nombre": "Imagina Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-28",
-      "cierre": "2026-09-30",
-      "ultima_actividad": "2026-11-18"
-    },
-    {
       "id": "67997174449",
       "nombre": "Independiente",
       "pais": "Perú",
@@ -94375,20 +94718,6 @@
       "etapa_label": "Prospectos Contactados",
       "monto": 0.0,
       "creado": "2026-01-15",
-      "cierre": "2026-02-28",
-      "ultima_actividad": "2026-11-17"
-    },
-    {
-      "id": "56200585896",
-      "nombre": "Autoland Perú Perfilamiento de Leads ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "LEADS",
-      "tipo_negocio_label": "Perfilamiento de Leads",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 60000.0,
-      "creado": "2026-02-13",
       "cierre": "2026-02-28",
       "ultima_actividad": "2026-11-17"
     },
@@ -94449,64 +94778,8 @@
       "ultima_actividad": "2026-11-17"
     },
     {
-      "id": "65173175656",
-      "nombre": "Armonhy Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-22",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
-      "id": "65176223134",
-      "nombre": "Grupo Zlatsu Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-22",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
       "id": "65177861393",
       "nombre": "AMMA Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-22",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
-      "id": "65180493098",
-      "nombre": "Vivemás Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-22",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
-      "id": "65182336672",
-      "nombre": "Inmobiliaria Urbalima",
       "pais": "Perú",
       "pais_real": false,
       "tipo_negocio": "OTRO",
@@ -94729,20 +95002,6 @@
       "ultima_actividad": "2026-11-17"
     },
     {
-      "id": "65719584153",
-      "nombre": "Paz Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-10-05",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
       "id": "65725157938",
       "nombre": "La Venturosa Inmobiliaria",
       "pais": "Perú",
@@ -94799,20 +95058,6 @@
       "ultima_actividad": "2026-11-17"
     },
     {
-      "id": "65742111019",
-      "nombre": "Menorca Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-10-05",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
       "id": "65746291592",
       "nombre": "Albamar Inmobiliaria",
       "pais": "Perú",
@@ -94857,20 +95102,6 @@
     {
       "id": "66507310977",
       "nombre": "Post venta Autoshop Perú",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "VENTAS",
-      "tipo_negocio_label": "Ventas",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-10-21",
-      "cierre": null,
-      "ultima_actividad": "2026-11-17"
-    },
-    {
-      "id": "66541720741",
-      "nombre": "Post venta GACSA",
       "pais": "Perú",
       "pais_real": true,
       "tipo_negocio": "VENTAS",
@@ -127743,9 +127974,9 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1009,
+    "correos": 1019,
     "notas": 372,
-    "llamadas": 397,
+    "llamadas": 404,
     "disponible": true
   }
 }
