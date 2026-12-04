@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T03:23:06.820504+00:00",
+  "generado": "2026-12-04T13:48:34.082574+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -81528,7 +81528,7 @@
     "total_enviados": 665,
     "tasa_apertura": 53.5,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 21.5,
+    "tasa_respuestas": 21.7,
     "cobertura_rubro": 6.2,
     "detalle": [
       {
@@ -83625,7 +83625,7 @@
         "estado_raw": "SENT",
         "aperturas": 0,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 1
       },
       {
         "id": "119225704572",
@@ -93739,7 +93739,7 @@
       "monto": 36582.0,
       "creado": "2026-01-26",
       "cierre": "2026-04-30",
-      "ultima_actividad": "2026-12-03"
+      "ultima_actividad": "2026-12-04"
     },
     {
       "id": "65731615281",
@@ -127974,7 +127974,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1019,
+    "correos": 1020,
     "notas": 372,
     "llamadas": 404,
     "disponible": true
