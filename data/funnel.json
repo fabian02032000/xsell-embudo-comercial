@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T21:44:14.413618+00:00",
+  "generado": "2026-12-05T03:10:33.508135+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73058,7 +73058,7 @@
       },
       "detalle": []
     },
-    "2026-12-04": {
+    "2026-12-05": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81525,12 +81525,44 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 675,
-    "tasa_apertura": 53.5,
+    "total_enviados": 676,
+    "tasa_apertura": 53.4,
     "tasa_clics": 0.0,
     "tasa_respuestas": 21.3,
-    "cobertura_rubro": 6.6,
+    "cobertura_rubro": 6.5,
     "detalle": [
+      {
+        "id": "122851817009",
+        "destinatario_email": "alagos@blcorredoresdeseguros.com",
+        "destinatario_nombre": null,
+        "empresa": "Blcorredoresdeseguros",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRV: Propuesta económica Xsell - Clínica Ricardo Palma Call",
+        "fecha": "2026-12-04",
+        "hora": "23:58",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "122874533736",
+        "destinatario_email": "alagos@blccorredoresdeseguros.com",
+        "destinatario_nombre": null,
+        "empresa": "Blccorredoresdeseguros",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRV: Propuesta económica Xsell - Clínica Ricardo Palma Call",
+        "fecha": "2026-12-04",
+        "hora": "23:54",
+        "estado": "Rebotado",
+        "estado_raw": "BOUNCED",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "122741244990",
         "destinatario_email": "jsantibanez@crp.com.pe",
@@ -81543,7 +81575,7 @@
         "hora": "20:37",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 26,
+        "aperturas": 27,
         "clics": 0,
         "respuestas": 0
       },
@@ -81863,7 +81895,7 @@
         "hora": "19:29",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 26,
+        "aperturas": 27,
         "clics": 0,
         "respuestas": 0
       },
@@ -81879,7 +81911,7 @@
         "hora": "14:59",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 26,
+        "aperturas": 27,
         "clics": 0,
         "respuestas": 2
       },
@@ -81895,7 +81927,7 @@
         "hora": "04:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 26,
+        "aperturas": 27,
         "clics": 0,
         "respuestas": 2
       },
@@ -81911,7 +81943,7 @@
         "hora": "17:21",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 26,
+        "aperturas": 27,
         "clics": 0,
         "respuestas": 2
       },
@@ -128134,7 +128166,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1032,
+    "correos": 1034,
     "notas": 372,
     "llamadas": 404,
     "disponible": true
