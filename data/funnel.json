@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T09:05:51.082147+00:00",
+  "generado": "2026-12-07T22:49:45.349383+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -81526,7 +81526,7 @@
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
     "total_enviados": 676,
-    "tasa_apertura": 53.4,
+    "tasa_apertura": 53.7,
     "tasa_clics": 0.0,
     "tasa_respuestas": 21.3,
     "cobertura_rubro": 6.5,
@@ -81623,7 +81623,7 @@
         "hora": "15:52",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 0,
+        "aperturas": 1,
         "clics": 0,
         "respuestas": 0
       },
@@ -82055,7 +82055,7 @@
         "hora": "04:49",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 0,
+        "aperturas": 1,
         "clics": 0,
         "respuestas": 0
       },
@@ -93920,6 +93920,20 @@
   },
   "negocios_detalle": [
     {
+      "id": "65726660665",
+      "nombre": "Líder Grupo Constructor",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-05",
+      "cierre": null,
+      "ultima_actividad": "2026-12-07"
+    },
+    {
       "id": "53946000216",
       "nombre": "Divemotor Perú Perfilamiento de Leads",
       "pais": "Perú",
@@ -94001,20 +94015,6 @@
       "monto": 60000.0,
       "creado": "2026-03-09",
       "cierre": "2026-04-30",
-      "ultima_actividad": "2026-12-04"
-    },
-    {
-      "id": "65726660665",
-      "nombre": "Líder Grupo Constructor",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-10-05",
-      "cierre": null,
       "ultima_actividad": "2026-12-04"
     },
     {
