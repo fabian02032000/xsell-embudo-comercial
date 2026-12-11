@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T07:57:42.806776+00:00",
+  "generado": "2026-12-11T01:25:54.879542+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73058,7 +73058,7 @@
       },
       "detalle": []
     },
-    "2026-12-10": {
+    "2026-12-11": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81525,12 +81525,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 676,
-    "tasa_apertura": 53.7,
+    "total_enviados": 677,
+    "tasa_apertura": 53.6,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 21.3,
+    "tasa_respuestas": 21.9,
     "cobertura_rubro": 6.5,
     "detalle": [
+      {
+        "id": "123164458008",
+        "destinatario_email": "antonio.x.torres@scania.com",
+        "destinatario_nombre": null,
+        "empresa": "Scania",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "RE:  Scania Chile - Propuesta Económica",
+        "fecha": "2026-12-10",
+        "hora": "22:31",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "122851817009",
         "destinatario_email": "alagos@blcorredoresdeseguros.com",
@@ -81545,7 +81561,7 @@
         "estado_raw": "SENT",
         "aperturas": 0,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 3
       },
       {
         "id": "122874533736",
@@ -81561,7 +81577,7 @@
         "estado_raw": "BOUNCED",
         "aperturas": 0,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 3
       },
       {
         "id": "122741244990",
@@ -81577,7 +81593,7 @@
         "estado_raw": "SENT",
         "aperturas": 27,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 3
       },
       {
         "id": "122702943811",
@@ -81623,7 +81639,7 @@
         "hora": "15:52",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 1,
+        "aperturas": 2,
         "clics": 0,
         "respuestas": 0
       },
@@ -81897,7 +81913,7 @@
         "estado_raw": "SENT",
         "aperturas": 27,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 3
       },
       {
         "id": "122243100701",
@@ -81913,7 +81929,7 @@
         "estado_raw": "SENT",
         "aperturas": 27,
         "clics": 0,
-        "respuestas": 2
+        "respuestas": 3
       },
       {
         "id": "122186334872",
@@ -81929,7 +81945,7 @@
         "estado_raw": "SENT",
         "aperturas": 27,
         "clics": 0,
-        "respuestas": 2
+        "respuestas": 3
       },
       {
         "id": "122145263111",
@@ -81945,7 +81961,7 @@
         "estado_raw": "SENT",
         "aperturas": 27,
         "clics": 0,
-        "respuestas": 2
+        "respuestas": 3
       },
       {
         "id": "122140687714",
@@ -82055,7 +82071,7 @@
         "hora": "04:49",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 1,
+        "aperturas": 2,
         "clics": 0,
         "respuestas": 0
       },
@@ -93920,8 +93936,8 @@
   },
   "negocios_detalle": [
     {
-      "id": "65726660665",
-      "nombre": "Líder Grupo Constructor",
+      "id": "68715571312",
+      "nombre": "Clínica Ricardo Palma ",
       "pais": "Perú",
       "pais_real": true,
       "tipo_negocio": "OTRO",
@@ -93929,23 +93945,9 @@
       "etapa": "1275439753",
       "etapa_label": "Prospectos Contactados",
       "monto": 0.0,
-      "creado": "2026-10-05",
-      "cierre": null,
-      "ultima_actividad": "2026-12-07"
-    },
-    {
-      "id": "53946000216",
-      "nombre": "Divemotor Perú Perfilamiento de Leads",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "LEADS",
-      "tipo_negocio_label": "Perfilamiento de Leads",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 60000.0,
-      "creado": "2026-01-15",
-      "cierre": "2026-01-31",
-      "ultima_actividad": "2026-12-04"
+      "creado": "2026-11-26",
+      "cierre": "2026-11-30",
+      "ultima_actividad": "2026-12-11"
     },
     {
       "id": "54616168313",
@@ -93959,6 +93961,34 @@
       "monto": 36582.0,
       "creado": "2026-01-26",
       "cierre": "2026-04-30",
+      "ultima_actividad": "2026-12-10"
+    },
+    {
+      "id": "65726660665",
+      "nombre": "Líder Grupo Constructor",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-05",
+      "cierre": null,
+      "ultima_actividad": "2026-12-10"
+    },
+    {
+      "id": "53946000216",
+      "nombre": "Divemotor Perú Perfilamiento de Leads",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "LEADS",
+      "tipo_negocio_label": "Perfilamiento de Leads",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 60000.0,
+      "creado": "2026-01-15",
+      "cierre": "2026-01-31",
       "ultima_actividad": "2026-12-04"
     },
     {
@@ -94057,20 +94087,6 @@
       "monto": 0.0,
       "creado": "2026-10-21",
       "cierre": null,
-      "ultima_actividad": "2026-12-04"
-    },
-    {
-      "id": "68715571312",
-      "nombre": "Clínica Ricardo Palma ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-26",
-      "cierre": "2026-11-30",
       "ultima_actividad": "2026-12-04"
     },
     {
@@ -128166,7 +128182,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1034,
+    "correos": 1036,
     "notas": 372,
     "llamadas": 404,
     "disponible": true
