@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T17:03:47.271160+00:00",
+  "generado": "2026-12-12T08:44:50.642140+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73058,7 +73058,7 @@
       },
       "detalle": []
     },
-    "2026-12-11": {
+    "2026-12-12": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81525,12 +81525,44 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 692,
+    "total_enviados": 694,
     "tasa_apertura": 53.0,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 21.4,
+    "tasa_respuestas": 21.3,
     "cobertura_rubro": 7.0,
     "detalle": [
+      {
+        "id": "123265485154",
+        "destinatario_email": "mercedes.ortiz@gacsa.pe",
+        "destinatario_nombre": "Mercedes Leonor Ortiz Galindo",
+        "empresa": "Gacsa",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "Mercedes, tu opinión sobre las citas de posventa",
+        "fecha": "2026-12-11",
+        "hora": "19:58",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "123270437734",
+        "destinatario_email": "jsantibanez@crp.com.pe",
+        "destinatario_nombre": null,
+        "empresa": "Crp",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRe: Propuesta económica Xsell - Clínica Ricardo Palma",
+        "fecha": "2026-12-11",
+        "hora": "18:28",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "123164833915",
         "destinatario_email": "jloayza@besco.com.pe",
@@ -81687,7 +81719,7 @@
         "hora": "04:22",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 0,
+        "aperturas": 1,
         "clics": 0,
         "respuestas": 0
       },
@@ -94246,6 +94278,20 @@
       "ultima_actividad": "2026-12-11"
     },
     {
+      "id": "56709557539",
+      "nombre": "Wigo Motors Perú Perfilamiento de Leads",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "LEADS",
+      "tipo_negocio_label": "Perfilamiento de Leads",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 60000.0,
+      "creado": "2026-02-23",
+      "cierre": "2026-02-28",
+      "ultima_actividad": "2026-12-11"
+    },
+    {
       "id": "57021836060",
       "nombre": "Intermotors Perú Perfilamiento de Leads ",
       "pais": "Perú",
@@ -94426,20 +94472,6 @@
       "creado": "2026-01-26",
       "cierre": "2026-04-30",
       "ultima_actividad": "2026-12-10"
-    },
-    {
-      "id": "56709557539",
-      "nombre": "Wigo Motors Perú Perfilamiento de Leads",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "LEADS",
-      "tipo_negocio_label": "Perfilamiento de Leads",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 60000.0,
-      "creado": "2026-02-23",
-      "cierre": "2026-02-28",
-      "ultima_actividad": "2026-12-04"
     },
     {
       "id": "56896657576",
@@ -128422,7 +128454,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1052,
+    "correos": 1054,
     "notas": 372,
     "llamadas": 404,
     "disponible": true
