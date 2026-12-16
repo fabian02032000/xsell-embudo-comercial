@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T07:42:07.878222+00:00",
+  "generado": "2026-12-16T18:28:03.608255+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -81526,7 +81526,7 @@
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
     "total_enviados": 718,
-    "tasa_apertura": 51.5,
+    "tasa_apertura": 51.7,
     "tasa_clics": 0.0,
     "tasa_respuestas": 20.9,
     "cobertura_rubro": 7.6,
@@ -82135,7 +82135,7 @@
         "hora": "04:20",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 0,
+        "aperturas": 1,
         "clics": 0,
         "respuestas": 0
       },
@@ -94167,7 +94167,7 @@
         "hora": "15:32",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 1,
+        "aperturas": 34,
         "clics": 0,
         "respuestas": 0
       },
@@ -94343,7 +94343,7 @@
         "hora": "23:34",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 1,
+        "aperturas": 34,
         "clics": 0,
         "respuestas": 1
       },
@@ -94591,6 +94591,20 @@
     ]
   },
   "negocios_detalle": [
+    {
+      "id": "65731615281",
+      "nombre": "Marcan Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-10-05",
+      "cierre": null,
+      "ultima_actividad": "2026-12-16"
+    },
     {
       "id": "68715571312",
       "nombre": "Clínica Ricardo Palma ",
@@ -94986,20 +95000,6 @@
     {
       "id": "65726660665",
       "nombre": "Líder Grupo Constructor",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-10-05",
-      "cierre": null,
-      "ultima_actividad": "2026-12-11"
-    },
-    {
-      "id": "65731615281",
-      "nombre": "Marcan Inmobiliaria",
       "pais": "Perú",
       "pais_real": true,
       "tipo_negocio": "OTRO",
