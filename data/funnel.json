@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T18:44:52.806775+00:00",
+  "generado": "2026-12-17T22:35:52.166999+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -81526,7 +81526,7 @@
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
     "total_enviados": 718,
-    "tasa_apertura": 51.7,
+    "tasa_apertura": 51.8,
     "tasa_clics": 0.0,
     "tasa_respuestas": 20.9,
     "cobertura_rubro": 7.6,
@@ -82471,7 +82471,7 @@
         "hora": "13:53",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 0,
+        "aperturas": 1,
         "clics": 0,
         "respuestas": 0
       },
@@ -94592,6 +94592,20 @@
   },
   "negocios_detalle": [
     {
+      "id": "65294998415",
+      "nombre": "Imagina Inmobiliaria",
+      "pais": "Perú",
+      "pais_real": false,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-09-28",
+      "cierre": "2026-09-30",
+      "ultima_actividad": "2026-12-17"
+    },
+    {
       "id": "65731615281",
       "nombre": "Marcan Inmobiliaria",
       "pais": "Perú",
@@ -95121,20 +95135,6 @@
       "monto": 0.0,
       "creado": "2026-09-22",
       "cierre": null,
-      "ultima_actividad": "2026-12-02"
-    },
-    {
-      "id": "65294998415",
-      "nombre": "Imagina Inmobiliaria",
-      "pais": "Perú",
-      "pais_real": false,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-09-28",
-      "cierre": "2026-09-30",
       "ultima_actividad": "2026-12-02"
     },
     {
