@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T13:48:53.982441+00:00",
+  "generado": "2026-12-17T18:44:52.806775+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -92839,7 +92839,7 @@
         "hora": "14:55",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 9,
+        "aperturas": 4,
         "clics": 0,
         "respuestas": 1
       },
