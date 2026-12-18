@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T22:35:52.166999+00:00",
+  "generado": "2026-12-18T01:47:13.428222+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73058,7 +73058,7 @@
       },
       "detalle": []
     },
-    "2026-12-17": {
+    "2026-12-18": {
       "fuentes": {
         "Comercial": {
           "contactos": 0,
@@ -81525,12 +81525,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 718,
-    "tasa_apertura": 51.8,
+    "total_enviados": 719,
+    "tasa_apertura": 51.7,
     "tasa_clics": 0.0,
     "tasa_respuestas": 20.9,
-    "cobertura_rubro": 7.6,
+    "cobertura_rubro": 7.5,
     "detalle": [
+      {
+        "id": "123899332231",
+        "destinatario_email": "jsantibanez@crp.com.pe",
+        "destinatario_nombre": null,
+        "empresa": "Crp",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRE: Propuesta económica Xsell - Clínica Ricardo Palma",
+        "fecha": "2026-12-18",
+        "hora": "00:18",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "123757938280",
         "destinatario_email": "jsantibanez@crp.com.pe",
@@ -94592,6 +94608,20 @@
   },
   "negocios_detalle": [
     {
+      "id": "68715571312",
+      "nombre": "Clínica Ricardo Palma ",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-11-26",
+      "cierre": "2026-11-30",
+      "ultima_actividad": "2026-12-18"
+    },
+    {
       "id": "65294998415",
       "nombre": "Imagina Inmobiliaria",
       "pais": "Perú",
@@ -94617,20 +94647,6 @@
       "monto": 0.0,
       "creado": "2026-10-05",
       "cierre": null,
-      "ultima_actividad": "2026-12-16"
-    },
-    {
-      "id": "68715571312",
-      "nombre": "Clínica Ricardo Palma ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-26",
-      "cierre": "2026-11-30",
       "ultima_actividad": "2026-12-16"
     },
     {
@@ -128838,7 +128854,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1082,
+    "correos": 1083,
     "notas": 372,
     "llamadas": 404,
     "disponible": true
