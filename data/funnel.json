@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T07:54:50.880350+00:00",
+  "generado": "2026-12-21T17:47:56.498702+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73114,7 +73114,28 @@
         "propuestas": 0,
         "ventas": 0
       },
-      "detalle": []
+      "detalle": [
+        {
+          "fecha": "2026-12-21",
+          "fuente": "Comercial",
+          "contacto": "SANACION CUANTICA PERU",
+          "negocio": "SANACION CUANTICA PERU",
+          "etapa": "Prospectos Contactados",
+          "nivel": "Contactos",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-21",
+          "fuente": "Comercial",
+          "contacto": "WILDER ODON ARANA TAPIA",
+          "negocio": "Wilder Odon Arana Tapia",
+          "etapa": "Prospectos Contactados",
+          "nivel": "Contactos",
+          "origen": "HubSpot",
+          "motivo": null
+        }
+      ]
     }
   },
   "metas_mensuales_default": {
@@ -81554,12 +81575,44 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 719,
-    "tasa_apertura": 51.7,
+    "total_enviados": 720,
+    "tasa_apertura": 51.8,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 20.9,
+    "tasa_respuestas": 20.8,
     "cobertura_rubro": 7.5,
     "detalle": [
+      {
+        "id": "124127838311",
+        "destinatario_email": "wilder.arana@gmail.com",
+        "destinatario_nombre": "WILDER ODON ARANA TAPIA",
+        "empresa": null,
+        "empresa_adivinada": false,
+        "rubro": null,
+        "asunto": "Levantamiento de información Xsell",
+        "fecha": "2026-12-21",
+        "hora": "17:10",
+        "estado": "Rebotado",
+        "estado_raw": "BOUNCED",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
+      {
+        "id": "124127820135",
+        "destinatario_email": "lilyeyzaguirre70@gmail.com",
+        "destinatario_nombre": "SANACION CUANTICA PERU",
+        "empresa": null,
+        "empresa_adivinada": false,
+        "rubro": null,
+        "asunto": "Levantamiento de Información Xsell ",
+        "fecha": "2026-12-21",
+        "hora": "17:08",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 1,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "123899332231",
         "destinatario_email": "jsantibanez@crp.com.pe",
@@ -94570,13 +94623,13 @@
     ]
   },
   "negocios_pipeline": {
-    "total_deals": 2446,
+    "total_deals": 2448,
     "pipeline_activo_valor": 185757789.6,
     "por_etapa": [
       {
         "etapa": "1275439753",
         "etapa_label": "Prospectos Contactados",
-        "cantidad": 371,
+        "cantidad": 373,
         "valor": 15874583.0
       },
       {
@@ -94636,6 +94689,34 @@
     ]
   },
   "negocios_detalle": [
+    {
+      "id": "70095746148",
+      "nombre": "SANACION CUANTICA PERU",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-12-21",
+      "cierre": "2026-12-31",
+      "ultima_actividad": "2026-12-21"
+    },
+    {
+      "id": "70105886333",
+      "nombre": "Wilder Odon Arana Tapia",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-12-21",
+      "cierre": "2026-12-31",
+      "ultima_actividad": "2026-12-21"
+    },
     {
       "id": "68715571312",
       "nombre": "Clínica Ricardo Palma ",
@@ -128883,9 +128964,9 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1083,
-    "notas": 372,
-    "llamadas": 404,
+    "correos": 1085,
+    "notas": 373,
+    "llamadas": 405,
     "disponible": true
   }
 }
