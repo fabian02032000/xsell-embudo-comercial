@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T17:47:56.498702+00:00",
+  "generado": "2026-12-21T23:51:21.092956+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -81575,12 +81575,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 720,
-    "tasa_apertura": 51.8,
+    "total_enviados": 721,
+    "tasa_apertura": 51.7,
     "tasa_clics": 0.0,
-    "tasa_respuestas": 20.8,
+    "tasa_respuestas": 20.9,
     "cobertura_rubro": 7.5,
     "detalle": [
+      {
+        "id": "124139831563",
+        "destinatario_email": "antonio.x.torres@scania.com",
+        "destinatario_nombre": null,
+        "empresa": "Scania",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "RE:  Scania Chile - Propuesta Económica",
+        "fecha": "2026-12-21",
+        "hora": "23:30",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "124127838311",
         "destinatario_email": "wilder.arana@gmail.com",
@@ -81609,9 +81625,9 @@
         "hora": "17:08",
         "estado": "Enviado",
         "estado_raw": "SENT",
-        "aperturas": 1,
+        "aperturas": 2,
         "clics": 0,
-        "respuestas": 0
+        "respuestas": 1
       },
       {
         "id": "123899332231",
@@ -94690,6 +94706,20 @@
   },
   "negocios_detalle": [
     {
+      "id": "54616168313",
+      "nombre": "Scania Chile Perfilamiento de Leads",
+      "pais": "Chile",
+      "pais_real": true,
+      "tipo_negocio": "LEADS",
+      "tipo_negocio_label": "Perfilamiento de Leads",
+      "etapa": "decisionmakerboughtin",
+      "etapa_label": "Propuesta Enviada/en revisión",
+      "monto": 36582.0,
+      "creado": "2026-01-26",
+      "cierre": "2026-04-30",
+      "ultima_actividad": "2026-12-21"
+    },
+    {
       "id": "70095746148",
       "nombre": "SANACION CUANTICA PERU",
       "pais": "Perú",
@@ -95066,20 +95096,6 @@
       "creado": "2026-10-21",
       "cierre": null,
       "ultima_actividad": "2026-12-15"
-    },
-    {
-      "id": "54616168313",
-      "nombre": "Scania Chile Perfilamiento de Leads",
-      "pais": "Chile",
-      "pais_real": true,
-      "tipo_negocio": "LEADS",
-      "tipo_negocio_label": "Perfilamiento de Leads",
-      "etapa": "decisionmakerboughtin",
-      "etapa_label": "Propuesta Enviada/en revisión",
-      "monto": 36582.0,
-      "creado": "2026-01-26",
-      "cierre": "2026-04-30",
-      "ultima_actividad": "2026-12-14"
     },
     {
       "id": "56611198307",
@@ -128964,7 +128980,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1085,
+    "correos": 1088,
     "notas": 373,
     "llamadas": 405,
     "disponible": true
