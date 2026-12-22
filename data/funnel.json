@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T14:31:47.737228+00:00",
+  "generado": "2026-12-22T20:33:24.275459+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73140,7 +73140,7 @@
     "2026-12-22": {
       "fuentes": {
         "Comercial": {
-          "contactos": 0,
+          "contactos": 8,
           "reuniones": 0,
           "propuestas": 0,
           "ventas": 0
@@ -73159,12 +73159,143 @@
         }
       },
       "total": {
-        "contactos": 0,
+        "contactos": 8,
         "reuniones": 0,
         "propuestas": 0,
         "ventas": 0
       },
-      "detalle": []
+      "detalle": [
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Alejandro  Luna",
+          "negocio": "Alejandro Luna",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Joel  Maynas Rengifo",
+          "negocio": "Joel Maynas Rengifo",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "Sin datos - 974 406 862",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Guido  Rodrigues",
+          "negocio": "Guido Rodrigues",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "Luis",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Azucena  Solorzano",
+          "negocio": "Azucena Solorzano",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "978 582 017",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "Luis Rivero @LRIVERO22",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "el ",
+          "negocio": "Sin datos 905 624 629",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "Sin datos - 966 538 649",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Oscar Alviarez",
+          "negocio": "Oscar Alviarez",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Edgardo  JIMENEZ GUERRERO",
+          "negocio": "Edgardo JIMENEZ GUERRERO",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "fuente": "Comercial",
+          "contacto": "Glotia",
+          "negocio": "Gloria",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        }
+      ]
     }
   },
   "metas_mensuales_default": {
@@ -81599,6 +81730,84 @@
       "negocio": "Indianorg ",
       "contacto": "Marco Paul Garcia Galdo",
       "email": "mgarcia@indianorg.com"
+    },
+    {
+      "deal_id": "70095814661",
+      "negocio": "Alejandro Luna",
+      "contacto": "Alejandro  Luna",
+      "email": ""
+    },
+    {
+      "deal_id": "70095815305",
+      "negocio": "Joel Maynas Rengifo",
+      "contacto": "Joel  Maynas Rengifo",
+      "email": ""
+    },
+    {
+      "deal_id": "70095815689",
+      "negocio": "Sin datos - 974 406 862",
+      "contacto": "(sin contacto)",
+      "email": ""
+    },
+    {
+      "deal_id": "70095815746",
+      "negocio": "Guido Rodrigues",
+      "contacto": "Guido  Rodrigues",
+      "email": ""
+    },
+    {
+      "deal_id": "70095816327",
+      "negocio": "Luis",
+      "contacto": "(sin contacto)",
+      "email": ""
+    },
+    {
+      "deal_id": "70095819592",
+      "negocio": "Azucena Solorzano",
+      "contacto": "Azucena  Solorzano",
+      "email": ""
+    },
+    {
+      "deal_id": "70106263098",
+      "negocio": "978 582 017",
+      "contacto": "(sin contacto)",
+      "email": ""
+    },
+    {
+      "deal_id": "70106264194",
+      "negocio": "Luis Rivero @LRIVERO22",
+      "contacto": "(sin contacto)",
+      "email": ""
+    },
+    {
+      "deal_id": "70106265411",
+      "negocio": "Sin datos 905 624 629",
+      "contacto": "el ",
+      "email": ""
+    },
+    {
+      "deal_id": "70106302893",
+      "negocio": "Sin datos - 966 538 649",
+      "contacto": "(sin contacto)",
+      "email": ""
+    },
+    {
+      "deal_id": "70106304160",
+      "negocio": "Oscar Alviarez",
+      "contacto": "Oscar Alviarez",
+      "email": ""
+    },
+    {
+      "deal_id": "70106306442",
+      "negocio": "Edgardo JIMENEZ GUERRERO",
+      "contacto": "Edgardo  JIMENEZ GUERRERO",
+      "email": ""
+    },
+    {
+      "deal_id": "70106307625",
+      "negocio": "Gloria",
+      "contacto": "Glotia",
+      "email": ""
     }
   ],
   "correos_insight": {
@@ -94684,7 +94893,7 @@
     ]
   },
   "negocios_pipeline": {
-    "total_deals": 2448,
+    "total_deals": 2461,
     "pipeline_activo_valor": 185757789.6,
     "por_etapa": [
       {
@@ -94738,7 +94947,7 @@
       {
         "etapa": "closedlost",
         "etapa_label": "Descartada",
-        "cantidad": 1403,
+        "cantidad": 1416,
         "valor": 123067885.2
       },
       {
@@ -94762,6 +94971,188 @@
       "monto": 0.0,
       "creado": "2026-12-21",
       "cierre": "2026-12-31",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095814661",
+      "nombre": "Alejandro Luna",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095815305",
+      "nombre": "Joel Maynas Rengifo",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095815689",
+      "nombre": "Sin datos - 974 406 862",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095815746",
+      "nombre": "Guido Rodrigues",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095816327",
+      "nombre": "Luis",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70095819592",
+      "nombre": "Azucena Solorzano",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106263098",
+      "nombre": "978 582 017",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106264194",
+      "nombre": "Luis Rivero @LRIVERO22",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106265411",
+      "nombre": "Sin datos 905 624 629",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106302893",
+      "nombre": "Sin datos - 966 538 649",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106304160",
+      "nombre": "Oscar Alviarez",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106306442",
+      "nombre": "Edgardo JIMENEZ GUERRERO",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "70106307625",
+      "nombre": "Gloria",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-22",
+      "cierre": "2026-12-22",
       "ultima_actividad": "2026-12-22"
     },
     {
@@ -129026,8 +129417,8 @@
   "actividades": {
     "desde_fecha": "2026-01-01",
     "correos": 1089,
-    "notas": 373,
-    "llamadas": 405,
+    "notas": 382,
+    "llamadas": 420,
     "disponible": true
   }
 }
