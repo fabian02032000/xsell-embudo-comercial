@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T23:51:21.092956+00:00",
+  "generado": "2026-12-22T06:28:16.132697+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73136,6 +73136,35 @@
           "motivo": null
         }
       ]
+    },
+    "2026-12-22": {
+      "fuentes": {
+        "Comercial": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "MKT Pauta": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "LinkedIn PACS": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        }
+      },
+      "total": {
+        "contactos": 0,
+        "reuniones": 0,
+        "propuestas": 0,
+        "ventas": 0
+      },
+      "detalle": []
     }
   },
   "metas_mensuales_default": {
@@ -81575,12 +81604,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 721,
+    "total_enviados": 722,
     "tasa_apertura": 51.7,
     "tasa_clics": 0.0,
     "tasa_respuestas": 20.9,
     "cobertura_rubro": 7.5,
     "detalle": [
+      {
+        "id": "124143704944",
+        "destinatario_email": "lilyeyzaguirre70@gmail.com",
+        "destinatario_nombre": "SANACION CUANTICA PERU",
+        "empresa": null,
+        "empresa_adivinada": false,
+        "rubro": null,
+        "asunto": "RE: Levantamiento de Información Xsell",
+        "fecha": "2026-12-22",
+        "hora": "00:06",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "124139831563",
         "destinatario_email": "antonio.x.torres@scania.com",
@@ -94706,20 +94751,6 @@
   },
   "negocios_detalle": [
     {
-      "id": "54616168313",
-      "nombre": "Scania Chile Perfilamiento de Leads",
-      "pais": "Chile",
-      "pais_real": true,
-      "tipo_negocio": "LEADS",
-      "tipo_negocio_label": "Perfilamiento de Leads",
-      "etapa": "decisionmakerboughtin",
-      "etapa_label": "Propuesta Enviada/en revisión",
-      "monto": 36582.0,
-      "creado": "2026-01-26",
-      "cierre": "2026-04-30",
-      "ultima_actividad": "2026-12-21"
-    },
-    {
       "id": "70095746148",
       "nombre": "SANACION CUANTICA PERU",
       "pais": "Perú",
@@ -94731,6 +94762,20 @@
       "monto": 0.0,
       "creado": "2026-12-21",
       "cierre": "2026-12-31",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
+      "id": "54616168313",
+      "nombre": "Scania Chile Perfilamiento de Leads",
+      "pais": "Chile",
+      "pais_real": true,
+      "tipo_negocio": "LEADS",
+      "tipo_negocio_label": "Perfilamiento de Leads",
+      "etapa": "decisionmakerboughtin",
+      "etapa_label": "Propuesta Enviada/en revisión",
+      "monto": 36582.0,
+      "creado": "2026-01-26",
+      "cierre": "2026-04-30",
       "ultima_actividad": "2026-12-21"
     },
     {
@@ -128980,7 +129025,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1088,
+    "correos": 1089,
     "notas": 373,
     "llamadas": 405,
     "disponible": true
