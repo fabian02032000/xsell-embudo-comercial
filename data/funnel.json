@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T20:33:24.275459+00:00",
+  "generado": "2026-12-23T00:45:55.142756+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73296,6 +73296,35 @@
           "motivo": null
         }
       ]
+    },
+    "2026-12-23": {
+      "fuentes": {
+        "Comercial": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "MKT Pauta": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "LinkedIn PACS": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        }
+      },
+      "total": {
+        "contactos": 0,
+        "reuniones": 0,
+        "propuestas": 0,
+        "ventas": 0
+      },
+      "detalle": []
     }
   },
   "metas_mensuales_default": {
@@ -81813,12 +81842,28 @@
   "correos_insight": {
     "remitente": "ingrid.mio@3eriza.com.pe",
     "desde_fecha": "2026-01-01",
-    "total_enviados": 722,
-    "tasa_apertura": 51.7,
+    "total_enviados": 723,
+    "tasa_apertura": 51.6,
     "tasa_clics": 0.0,
     "tasa_respuestas": 20.9,
     "cobertura_rubro": 7.5,
     "detalle": [
+      {
+        "id": "124188592947",
+        "destinatario_email": "jsantibanez@crp.com.pe",
+        "destinatario_nombre": null,
+        "empresa": "Crp",
+        "empresa_adivinada": true,
+        "rubro": null,
+        "asunto": "\tRE: Propuesta económica Xsell - Clínica Ricardo Palma",
+        "fecha": "2026-12-22",
+        "hora": "21:55",
+        "estado": "Enviado",
+        "estado_raw": "SENT",
+        "aperturas": 0,
+        "clics": 0,
+        "respuestas": 0
+      },
       {
         "id": "124143704944",
         "destinatario_email": "lilyeyzaguirre70@gmail.com",
@@ -94960,6 +95005,20 @@
   },
   "negocios_detalle": [
     {
+      "id": "68715571312",
+      "nombre": "Clínica Ricardo Palma ",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-11-26",
+      "cierre": "2026-11-30",
+      "ultima_actividad": "2026-12-22"
+    },
+    {
       "id": "70095746148",
       "nombre": "SANACION CUANTICA PERU",
       "pais": "Perú",
@@ -95182,20 +95241,6 @@
       "creado": "2026-12-21",
       "cierre": "2026-12-31",
       "ultima_actividad": "2026-12-21"
-    },
-    {
-      "id": "68715571312",
-      "nombre": "Clínica Ricardo Palma ",
-      "pais": "Perú",
-      "pais_real": true,
-      "tipo_negocio": "OTRO",
-      "tipo_negocio_label": "Otro",
-      "etapa": "1275439753",
-      "etapa_label": "Prospectos Contactados",
-      "monto": 0.0,
-      "creado": "2026-11-26",
-      "cierre": "2026-11-30",
-      "ultima_actividad": "2026-12-18"
     },
     {
       "id": "65294998415",
@@ -129416,7 +129461,7 @@
   ],
   "actividades": {
     "desde_fecha": "2026-01-01",
-    "correos": 1089,
+    "correos": 1090,
     "notas": 382,
     "llamadas": 420,
     "disponible": true
