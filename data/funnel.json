@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T20:08:14.613592+00:00",
+  "generado": "2026-12-24T00:22:12.255788+00:00",
   "dias": {
     "2018-08-02": {
       "fuentes": {
@@ -73300,6 +73300,56 @@
     "2026-12-23": {
       "fuentes": {
         "Comercial": {
+          "contactos": 1,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "MKT Pauta": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        },
+        "LinkedIn PACS": {
+          "contactos": 0,
+          "reuniones": 0,
+          "propuestas": 0,
+          "ventas": 0
+        }
+      },
+      "total": {
+        "contactos": 1,
+        "reuniones": 0,
+        "propuestas": 0,
+        "ventas": 0
+      },
+      "detalle": [
+        {
+          "fecha": "2026-12-23",
+          "fuente": "Comercial",
+          "contacto": "Maria Efige Oyola Ramirez ",
+          "negocio": "Oyola Ramirez Maria Efige",
+          "etapa": "Prospectos Contactados",
+          "nivel": "Contactos",
+          "origen": "HubSpot",
+          "motivo": null
+        },
+        {
+          "fecha": "2026-12-23",
+          "fuente": "Comercial",
+          "contacto": "(sin contacto)",
+          "negocio": "Si  datos - 950 357 928",
+          "etapa": "Descartada",
+          "nivel": "Fuera del embudo",
+          "origen": "HubSpot",
+          "motivo": null
+        }
+      ]
+    },
+    "2026-12-24": {
+      "fuentes": {
+        "Comercial": {
           "contactos": 0,
           "reuniones": 0,
           "propuestas": 0,
@@ -81794,6 +81844,12 @@
       "deal_id": "70095819592",
       "negocio": "Azucena Solorzano",
       "contacto": "Azucena  Solorzano",
+      "email": ""
+    },
+    {
+      "deal_id": "70095941379",
+      "negocio": "Si  datos - 950 357 928",
+      "contacto": "(sin contacto)",
       "email": ""
     },
     {
@@ -94938,13 +94994,13 @@
     ]
   },
   "negocios_pipeline": {
-    "total_deals": 2461,
+    "total_deals": 2463,
     "pipeline_activo_valor": 185757789.6,
     "por_etapa": [
       {
         "etapa": "1275439753",
         "etapa_label": "Prospectos Contactados",
-        "cantidad": 373,
+        "cantidad": 374,
         "valor": 15874583.0
       },
       {
@@ -94992,7 +95048,7 @@
       {
         "etapa": "closedlost",
         "etapa_label": "Descartada",
-        "cantidad": 1416,
+        "cantidad": 1417,
         "valor": 123067885.2
       },
       {
@@ -95016,6 +95072,34 @@
       "monto": 0.0,
       "creado": "2026-11-26",
       "cierre": "2026-11-30",
+      "ultima_actividad": "2026-12-23"
+    },
+    {
+      "id": "70095941379",
+      "nombre": "Si  datos - 950 357 928",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "closedlost",
+      "etapa_label": "Descartada",
+      "monto": 0.0,
+      "creado": "2026-12-23",
+      "cierre": "2026-12-23",
+      "ultima_actividad": "2026-12-23"
+    },
+    {
+      "id": "70095942027",
+      "nombre": "Oyola Ramirez Maria Efige",
+      "pais": "Perú",
+      "pais_real": true,
+      "tipo_negocio": "OTRO",
+      "tipo_negocio_label": "Otro",
+      "etapa": "1275439753",
+      "etapa_label": "Prospectos Contactados",
+      "monto": 0.0,
+      "creado": "2026-12-23",
+      "cierre": "2026-12-31",
       "ultima_actividad": "2026-12-23"
     },
     {
@@ -129462,8 +129546,8 @@
   "actividades": {
     "desde_fecha": "2026-01-01",
     "correos": 1091,
-    "notas": 382,
-    "llamadas": 420,
+    "notas": 383,
+    "llamadas": 422,
     "disponible": true
   }
 }
